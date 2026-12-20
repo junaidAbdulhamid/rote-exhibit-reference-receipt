@@ -1,0 +1,4 @@
+{
+  "inventory": [{"id":"checklist","revision":2},{"id":"fixture-photo","revision":1}],
+  "references": [{"id":"checklist","revision":1},{"id":"fixture-photo","revision":1},{"id":"fixture-photo","revision":1},{"id":"bench-note","revision":1}]
+}
